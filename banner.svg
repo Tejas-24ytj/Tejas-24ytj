@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Tejas Lamkhade, Software Engineer, Cloud and DevOps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#10243e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#38bdf8" opacity="0.13"/>
+    </pattern>
+    <path id="hex" d="M0-46 40-23V23L0 46-40 23V-23Z"/>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#dots)"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="132" font-size="60" font-weight="700" fill="#f0f6fc">Tejas Lamkhade</text>
+    <rect x="74" y="156" width="88" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="72" y="204" font-size="28" font-weight="500" fill="#7dd3fc">Software Engineer  |  Cloud and DevOps</text>
+    <text x="72" y="242" font-size="20" fill="#9fb0c3">Kubernetes  /  Terraform  /  AWS  /  CI/CD</text>
+  </g>
+
+  <g stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 6" opacity="0.6">
+    <path d="M940 150 850 82M940 150 850 218M940 150 1030 82M940 150 1030 218M940 150H1100"/>
+  </g>
+  <g fill="#0f1b2d" stroke="url(#accent)" stroke-width="3">
+    <use href="#hex" transform="translate(940 150) scale(1.25)"/>
+    <use href="#hex" transform="translate(850 82) scale(.7)"/>
+    <use href="#hex" transform="translate(850 218) scale(.7)"/>
+    <use href="#hex" transform="translate(1030 82) scale(.7)"/>
+    <use href="#hex" transform="translate(1030 218) scale(.7)"/>
+    <use href="#hex" transform="translate(1100 150) scale(.7)"/>
+  </g>
+  <g fill="none" stroke="#7dd3fc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M922 134 906 150 922 166M958 134 974 150 958 166M947 128 933 172"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="850" cy="82" r="7"/>
+    <circle cx="850" cy="218" r="7"/>
+    <circle cx="1030" cy="82" r="7"/>
+    <circle cx="1030" cy="218" r="7"/>
+    <circle cx="1100" cy="150" r="7"/>
+  </g>
+</svg>
