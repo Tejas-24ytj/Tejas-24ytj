@@ -34,9 +34,8 @@ Hey, I'm Tejas Lamkhade, a Software Engineer from Pune, India, focused on cloud 
 ### Connect with me
 
 <p>
-  <a href="https://www.linkedin.com/in/tejas-lamkhade-78b587229/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/tejaslamkhade"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" /></a>
   <a href="https://twitter.com/tejas_flyer"><img src="https://img.shields.io/badge/Twitter-000000?style=flat&logo=x&logoColor=white" alt="Twitter" /></a>
   <a href="mailto:tblamkhade24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://hashnode.com/@tejas24l"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=flat&logo=hashnode&logoColor=white" alt="Hashnode" /></a>
-  <a href="https://medium.com/@tblamkhade"><img src="https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://medium.com/@tblamkhade24"><img src="https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white" alt="Medium" /></a>
 </p>
